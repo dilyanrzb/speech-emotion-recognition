@@ -1,0 +1,71 @@
+Historical evaluation outputs from the original training notebook.
+Not a new run.
+
+MLP Test accuracy: 78.80%
+              precision    recall  f1-score   support
+
+       angry      0.826     0.859     0.842       227
+     disgust      0.807     0.739     0.771       226
+     fearful      0.711     0.717     0.714       226
+       happy      0.760     0.740     0.750       227
+         sad      0.762     0.805     0.783       226
+   surprised      0.960     0.970     0.965        99
+
+    accuracy                          0.788      1231
+   macro avg      0.804     0.805     0.804      1231
+weighted avg      0.788     0.788     0.788      1231
+
+Training SVM... (this may take a few minutes on CPU)
+
+SVM (RBF) test accuracy: 79.94%
+              precision    recall  f1-score   support
+
+       angry      0.838     0.841     0.840       227
+     disgust      0.794     0.752     0.773       226
+     fearful      0.759     0.712     0.735       226
+       happy      0.771     0.784     0.777       227
+         sad      0.755     0.832     0.792       226
+   surprised      0.990     0.970     0.980        99
+
+    accuracy                          0.799      1231
+   macro avg      0.818     0.815     0.816      1231
+weighted avg      0.800     0.799     0.799      1231
+
+=============================================
+Model                       Test Accuracy
+=============================================
+SVM (RBF kernel)                   79.94%
+MLP (our model)                    78.80%
+=============================================
+
+=== MLP Results — SAVEE ===
+Evaluated: 360 | Skipped: 0
+              precision    recall  f1-score   support
+
+       angry       0.29      0.72      0.41        60
+     disgust       0.38      0.30      0.34        60
+     fearful       0.53      0.15      0.23        60
+       happy       0.29      0.17      0.21        60
+         sad       0.29      0.53      0.38        60
+   surprised       0.00      0.00      0.00        60
+
+    accuracy                           0.31       360
+   macro avg       0.30      0.31      0.26       360
+weighted avg       0.30      0.31      0.26       360
+
+
+
+
+=== CNN SAVEE Cross-Corpus Results ===
+              precision    recall  f1-score   support
+
+       angry       0.45      0.48      0.47        60
+     disgust       0.27      0.60      0.37        60
+     fearful       0.44      0.07      0.12        60
+       happy       0.24      0.28      0.26        60
+         sad       0.34      0.37      0.35        60
+   surprised       0.40      0.10      0.16        60
+
+    accuracy                           0.32       360
+   macro avg       0.36      0.32      0.29       360
+weighted avg       0.36      0.32      0.29       360

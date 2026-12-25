@@ -1,0 +1,10 @@
+numpy
+librosa
+soundfile
+matplotlib
+seaborn
+tqdm
+torch
+scikit-learn
+joblib
+notebook
