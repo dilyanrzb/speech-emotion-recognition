@@ -1,7 +1,5 @@
 # Speech Emotion Recognition
 
-Bachelor’s Computer Science senior team project | 2025–2026
-
 An experimental speech emotion recognition system designed for resource-constrained, on-device inference. The project classifies six emotional categories from short speech recordings and compares classical machine learning with neural networks.
 
 ## Overview
